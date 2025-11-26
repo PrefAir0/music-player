@@ -1,10 +1,11 @@
 .player{
-    padding: 20px;
+    padding: 50px;
     background: linear-gradient(-35deg, #5A5A5A, #2A2929);
-    width: 600px;
+    width: 500px;
     display: flex;
     justify-content: center;
     border-radius: 80px;
+    height: auto;
 }
 
 .player-elem{
@@ -14,24 +15,29 @@
 }
 
 .display {
-    padding: 0px 20px 0 20px;
+    box-sizing: content-box;
+    width: 500px;
     display: flex;
     flex-direction: column;
     background: radial-gradient(#5A5A5A, #D9D9D9);
     border-radius: 30px;
     text-align: center;
     align-items: center;
+    height: 450px;
+
 }
 
 .display p{
-    font-size: 36px;
+    font-size: 32px;
+    text-align: center;
+    padding: 0 20px;
 }
 
 .display img{
-    width: 300px;
-    height: 300px;
+    width: 275px;
+    height: 275px;
     border-radius: 40px;
-    margin-top: 55px;
+    margin-top: 30px;
 }
 
 .track-settings{
@@ -40,11 +46,20 @@
     display: flex;
     align-items: center;
     justify-content: space-around;
+    flex-direction: column;
     margin-top: 20px;
     aspect-ratio: 1 / 1;
     border-radius: 360px;
-    /* gap: 30px; */
+    
 }
+
+.tracking-track{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
 
 .track-settings img{
     width: 50px;
